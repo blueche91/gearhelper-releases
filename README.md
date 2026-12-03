@@ -1,4 +1,5 @@
 # Gear Helper
+**Website / Сайт: https://blueche91.github.io/gearhelper-releases/**
 
 A light Windows app for gaming mice, keyboards, headsets and laptops. A lighter alternative to Logitech G HUB, Razer Synapse, ASUS Armoury Crate and G-Helper.
 

@@ -1,0 +1,124 @@
+{
+  "download": "https://github.com/blueche91/gearhelper-releases/releases/latest",
+  "issues": "https://github.com/blueche91/gearhelper-releases/issues",
+  "screenshots": [
+    { "file": "img/mouse.png", "en": "Razer mouse: DPI and polling rate", "ru": "Мышь Razer: DPI и частота опроса" },
+    { "file": "img/headset.png", "en": "Logitech PRO X headset: equalizer and sidetone", "ru": "Гарнитура Logitech PRO X: эквалайзер и самопрослушивание" },
+    { "file": "img/mic.png", "en": "Microphone voice processing", "ru": "Обработка голоса с микрофона" },
+    { "file": "img/laptop.png", "en": "ASUS laptop profiles", "ru": "Профили ноутбука ASUS" }
+  ],
+  "en": {
+    "title": "Gear Helper: light app for gaming mice, headsets and laptops",
+    "nav": { "features": "Features", "devices": "Devices", "download": "Download", "faq": "FAQ" },
+    "hero": {
+      "kicker": "Free for Windows 10 and 11",
+      "title": "One light app for your mouse, headset and laptop",
+      "text": "Mouse DPI, polling rate, headset EQ, battery charge and ASUS laptop modes in one small program. A lighter alternative to Logitech G HUB, Razer Synapse, ASUS Armoury Crate and G-Helper.",
+      "button": "Download for Windows",
+      "note": "No install. Unzip and run."
+    },
+    "experimental": "experimental",
+    "featuresTitle": "What it does",
+    "features": [
+      { "icon": "mouse", "title": "Mice", "text": "Change mouse DPI with a slider, a number field or presets (400, 800, 1600, 3200) and set the polling rate (125, 500, 1000 Hz). Razer mice also get DPI levels, button settings and sleep. Settings come back by themselves when the mouse wakes up or reconnects." },
+      { "icon": "keyboard", "title": "Keyboards", "text": "F1-F12 key mode on Logitech K380 and similar keyboards. Keychron settings on their own page." },
+      { "icon": "headset", "title": "Headsets", "text": "Logitech PRO X and similar: volume, sidetone, equalizer with G HUB presets and your own presets." },
+      { "icon": "battery", "title": "Battery", "text": "The charge of your mouse, keyboard and headset next to the clock and right on the taskbar. AirPods and Beats charge too (experimental)." },
+      { "icon": "mic", "title": "Microphone processing", "experimental": true, "text": "Noise removal, even loudness and tone presets, a record and listen test, and voice effects (phone, radio, robot, pitch shift, echo and more). Works in Discord, Teams and other voice apps. Off by default." },
+      { "icon": "import", "title": "G HUB profile import", "text": "Brings your G HUB settings over." },
+      { "icon": "laptop", "title": "ASUS laptops", "experimental": true, "text": "Performance modes, keyboard backlight, battery charge limit, fan speeds and your own fan curve, GPU mode, laptop profiles that switch on AC or battery. A feature shows only after the laptop firmware confirmed it supports it." },
+      { "icon": "laptop", "title": "HP laptops", "experimental": true, "text": "Read only: shows what the HP BIOS reports." },
+      { "icon": "sound", "title": "Sound", "text": "Volume, mic level and boost, default devices." }
+    ],
+    "featuresNote": "Most features are tested on a small number of devices. Anything marked experimental may not work on your model.",
+    "devicesTitle": "Supported devices",
+    "devices": [
+      { "group": "Mice", "items": ["Razer mice", "Logitech mice"] },
+      { "group": "Keyboards", "items": ["Logitech K380 and similar", "Keychron (USB and 2.4G receiver)"] },
+      { "group": "Headsets and headphones", "items": ["Logitech PRO X and similar", "Bluetooth headphones, including AirPods and Beats (charge)"] },
+      { "group": "Laptops", "items": ["ASUS (ROG and others with the ASUS firmware interface)", "HP (read only)"] }
+    ],
+    "devicesNote": "Other devices may show up with limited info, such as name and charge.",
+    "downloadTitle": "Download and run",
+    "steps": [
+      "Open the latest release and download gearhelper.zip (or just gearhelper.exe).",
+      "Unzip it into a folder of your own, for example Documents. No install needed. Keep it out of Program Files, or the app cannot update itself.",
+      "Close Razer Synapse and Logitech G HUB first, so they do not fight over the device.",
+      "Run gearhelper.exe."
+    ],
+    "downloadNote": "The app is not code signed, so Windows SmartScreen may say \"Windows protected your PC\". Click \"More info\", then \"Run anyway\". The app checks for a new version once a day and asks before it updates. Updates are signed and checked before install.",
+    "privacyTitle": "Private and light",
+    "privacy": [
+      "No background service and no polling when nothing is open. The tray icon costs almost nothing.",
+      "No telemetry. Diagnostics are sent only when you press \"Send diagnostics\" in Help, and the app asks you before anything leaves your PC.",
+      "No third-party drivers. Gear Helper talks to devices only through what Windows and the vendor already installed (HID, WMI, the vendor ACPI device).",
+      "Admin rights (UAC) are asked only for the one action that needs them, never at start."
+    ],
+    "faqTitle": "Questions",
+    "faq": [
+      { "q": "Can it replace G HUB or Razer Synapse?", "a": "For mouse DPI, polling rate, headset EQ and battery, yes. Close G HUB and Synapse while Gear Helper runs, so they do not fight over the device. Your G HUB profiles can be imported." },
+      { "q": "Can it replace Armoury Crate or G-Helper on an ASUS laptop?", "a": "Partly, and it is experimental: performance modes, fans, backlight, charge limit and GPU mode. A feature shows only if your laptop firmware confirms it." },
+      { "q": "Where are the settings and logs?", "a": "Settings live in %APPDATA%\\Gear Helper, logs in %LOCALAPPDATA%\\Gear Helper\\logs." },
+      { "q": "My device is not supported. What now?", "a": "Open an issue on GitHub. The \"Send diagnostics\" button in the app collects what is needed to add a device." }
+    ],
+    "footer": "Third-party licenses: THIRD-PARTY.txt in the zip and \"Licenses\" in the app.",
+    "feedback": "Report a bug or ask for a device"
+  },
+  "ru": {
+    "title": "Gear Helper: легкая программа для игровых мышей, гарнитур и ноутбуков",
+    "nav": { "features": "Возможности", "devices": "Устройства", "download": "Скачать", "faq": "Вопросы" },
+    "hero": {
+      "kicker": "Бесплатно для Windows 10 и 11",
+      "title": "Одна легкая программа для мыши, гарнитуры и ноутбука",
+      "text": "DPI мыши, частота опроса, эквалайзер гарнитуры, заряд и режимы ноутбуков ASUS в одной маленькой программе. Легкая замена Logitech G HUB, Razer Synapse, ASUS Armoury Crate и G-Helper.",
+      "button": "Скачать для Windows",
+      "note": "Без установки. Распакуйте и запустите."
+    },
+    "experimental": "проба",
+    "featuresTitle": "Что умеет",
+    "features": [
+      { "icon": "mouse", "title": "Мыши", "text": "DPI ползунком, числом или кнопками (400, 800, 1600, 3200), частота опроса (125, 500, 1000 Гц). У мышей Razer еще ступени DPI, кнопки и сон. Настройки сами возвращаются, когда мышь просыпается или снова подключается." },
+      { "icon": "keyboard", "title": "Клавиатуры", "text": "Режим клавиш F1-F12 на Logitech K380 и похожих. Настройки Keychron на своей странице." },
+      { "icon": "headset", "title": "Гарнитуры", "text": "Logitech PRO X и похожие: громкость, самопрослушивание, эквалайзер с пресетами G HUB и своими." },
+      { "icon": "battery", "title": "Заряд", "text": "Заряд мыши, клавиатуры и гарнитуры возле часов и прямо на панели задач. Заряд AirPods и Beats (проба)." },
+      { "icon": "mic", "title": "Обработка микрофона", "experimental": true, "text": "Шумодав, ровная громкость, тембр, запись и прослушивание, эффекты голоса (телефон, радио, робот, высота голоса, эхо и другие). Работает в Discord, Teams и других программах для звонков. По умолчанию выключена." },
+      { "icon": "import", "title": "Импорт профилей G HUB", "text": "Переносит ваши настройки из G HUB." },
+      { "icon": "laptop", "title": "Ноутбуки ASUS", "experimental": true, "text": "Режимы производительности, подсветка клавиатуры, предел заряда батареи, обороты вентиляторов и своя кривая, режим видеокарты, профили с переключением от сети и от батареи. Функция показывается только после того, как прошивка ноутбука подтвердила ее." },
+      { "icon": "laptop", "title": "Ноутбуки HP", "experimental": true, "text": "Только чтение: показывает, что сообщает BIOS HP." },
+      { "icon": "sound", "title": "Звук", "text": "Громкость, уровень и усиление микрофона, устройства по умолчанию." }
+    ],
+    "featuresNote": "Большая часть проверена на небольшом числе устройств. То, что помечено как проба, может не работать на вашей модели.",
+    "devicesTitle": "Поддерживаемые устройства",
+    "devices": [
+      { "group": "Мыши", "items": ["Мыши Razer", "Мыши Logitech"] },
+      { "group": "Клавиатуры", "items": ["Logitech K380 и похожие", "Keychron (USB и приемник 2.4G)"] },
+      { "group": "Гарнитуры и наушники", "items": ["Logitech PRO X и похожие", "Bluetooth-наушники, в том числе AirPods и Beats (заряд)"] },
+      { "group": "Ноутбуки", "items": ["ASUS (ROG и другие с интерфейсом прошивки ASUS)", "HP (только чтение)"] }
+    ],
+    "devicesNote": "Другие устройства могут показываться с неполными сведениями, например только имя и заряд.",
+    "downloadTitle": "Скачать и запустить",
+    "steps": [
+      "Откройте последний выпуск и скачайте gearhelper.zip (или только gearhelper.exe).",
+      "Распакуйте в свою папку, например Документы. Установка не нужна. Не кладите в Program Files: иначе программа не сможет обновиться.",
+      "Сначала закройте Razer Synapse и Logitech G HUB, чтобы они не спорили за устройство.",
+      "Запустите gearhelper.exe."
+    ],
+    "downloadNote": "Программа не подписана, поэтому SmartScreen может написать «Windows защитила компьютер». Нажмите «Подробнее», потом «Выполнить в любом случае». Раз в день программа проверяет новую версию и спрашивает, обновиться ли. Обновления подписаны и проверяются перед установкой.",
+    "privacyTitle": "Приватно и легко",
+    "privacy": [
+      "Нет фоновой службы и нет опроса устройств, когда ничего не открыто. Значок в трее почти ничего не потребляет.",
+      "Нет телеметрии. Диагностика отправляется только по кнопке в «Помощи», и программа спрашивает перед отправкой.",
+      "Нет сторонних драйверов. Программа работает только через то, что уже поставили Windows и производитель (HID, WMI, ACPI-устройство производителя).",
+      "Права администратора (UAC) запрашиваются только для того действия, которому они нужны, и никогда при запуске."
+    ],
+    "faqTitle": "Вопросы",
+    "faq": [
+      { "q": "Заменит ли G HUB или Razer Synapse?", "a": "Для DPI, частоты опроса, эквалайзера гарнитуры и заряда да. Пока работает Gear Helper, закройте G HUB и Synapse, чтобы они не спорили за устройство. Профили G HUB можно перенести." },
+      { "q": "Заменит ли Armoury Crate или G-Helper на ноутбуке ASUS?", "a": "Частично, и это проба: режимы производительности, вентиляторы, подсветка, предел заряда и режим видеокарты. Функция видна, только если прошивка ноутбука ее подтвердила." },
+      { "q": "Где настройки и логи?", "a": "Настройки: %APPDATA%\\Gear Helper, логи: %LOCALAPPDATA%\\Gear Helper\\logs." },
+      { "q": "Моего устройства нет. Что делать?", "a": "Создайте issue на GitHub. Кнопка отправки диагностики в программе собирает все, что нужно для добавления устройства." }
+    ],
+    "footer": "Сторонние лицензии: THIRD-PARTY.txt в архиве и кнопка «Лицензии» в программе.",
+    "feedback": "Сообщить об ошибке или попросить устройство"
+  }
+}
